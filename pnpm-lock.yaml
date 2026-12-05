@@ -167,11 +167,11 @@ importers:
   .:
     devDependencies:
       '@nemesis-oss/ollama-sdk':
-        specifier: 1.25.3
-        version: 1.25.3(zod@4.6.7)
+        specifier: 1.27.2
+        version: 1.27.2(zod@4.6.7)
       '@types/node':
         specifier: ^26.6.5
-        version: 26.6.6
+        version: 26.6.11
       tsx:
         specifier: ^4.23.15
         version: 4.23.15
@@ -340,8 +340,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@nemesis-oss/ollama-sdk@1.25.3':
-    resolution: {integrity: sha512-NjNn8octYsXcgouxDhy03Dot3ytaCxJ1jr8sTdtY5lV3grL4+XhesztOXhCX8+iolNAcYub/+Hhpr+oHPVcXjQ==}
+  '@nemesis-oss/ollama-sdk@1.27.2':
+    resolution: {integrity: sha512-Nl2nqZ6gHl0WWf8FLfIsis2szAAPzegroUCWzVhwfiNtwfylDHMwe49CxbzS6bbwIQV7F5g00DhZY1O92rqfrw==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
       '@modelcontextprotocol/client': ^2.1.0
@@ -353,8 +353,8 @@ packages:
       '@opentelemetry/api':
         optional: true
 
-  '@types/node@26.6.6':
-    resolution: {integrity: sha512-MzQj+8Kx3XI40OmUAE6Qoh58ZMNstNNMwn2nfd3qWsfe7nDNSqJNzes4njhz6AHwrSHOffSLwXU6yb474Q4aog==}
+  '@types/node@26.6.11':
+    resolution: {integrity: sha512-uUyQ2XLEz+EXh34lmS3GhKrkqn/8FU7KUiKRpk347At2bmnMVWss45yz8b4FG/tUtmV1tV/+TVkITItPROyeeQ==}
 
   '@typescript/typescript-aix-ppc64@7.0.2':
     resolution: {integrity: sha512-MTKKkWB7p/0E9xi1d1tHtZ5PiLkGEMIq88pK2CubZjOsLtYTLqhgIgi6zepFa+9GHZ6h05NMCkQxGKiPXMxXtQ==}
@@ -582,11 +582,11 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@nemesis-oss/ollama-sdk@1.25.3(zod@4.6.7)':
+  '@nemesis-oss/ollama-sdk@1.27.2(zod@4.6.7)':
     dependencies:
       zod: 4.6.7
 
-  '@types/node@26.6.6':
+  '@types/node@26.6.11':
     dependencies:
       undici-types: 8.9.0
 
